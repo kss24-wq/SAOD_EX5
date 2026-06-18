@@ -1,0 +1,11 @@
+﻿  classes.cpp
+C:\Users\potato\Desktop\саод\Задача 3\Ex3\classes\String.h(51,24): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'classes.cpp')
+  
+C:\Users\potato\Desktop\саод\Задача 3\Ex3\classes\String.h(52,38): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'classes.cpp')
+  
+C:\Users\potato\Desktop\саод\Задача 3\Ex3\classes\String.h(91,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'classes.cpp')
+  
+  classes.vcxproj -> C:\Users\potato\Desktop\саод\Задача 3\Ex3\x64\Debug\classes.exe
